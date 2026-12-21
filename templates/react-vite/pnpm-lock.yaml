@@ -24,8 +24,8 @@ importers:
         specifier: 7.56.1
         version: 7.56.1(react@19.1.0)
       react-router:
-        specifier: 7.18.5
-        version: 7.18.5(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        specifier: 7.18.8
+        version: 7.18.8(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       swr:
         specifier: 2.3.6
         version: 2.3.6(react@19.1.0)
@@ -1668,13 +1668,16 @@ packages:
     resolution: {integrity: sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ==}
     engines: {node: '>=0.10.0'}
 
-  react-router@7.18.5:
-    resolution: {integrity: sha512-dTgvcXDOrLPrlLHrcZAqWveiK1hMSqN+rGAJzegP8HtmNkfRxOoshGWBNX3ZJ0cZjOHkRdlUJtaIhZMLLyGyPw==}
+  react-router@7.18.8:
+    resolution: {integrity: sha512-LnPnMZTy6gMR7HWjFAC30coppvwdLOfLgjG0qCkagWg5lc6mwlZngf1UxIW4iONj/DM91q+uttSr4w298Jytsw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
+      '@types/react': '>=18'
       react: '>=18'
       react-dom: '>=18'
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
       react-dom:
         optional: true
 
@@ -3490,12 +3493,13 @@ snapshots:
 
   react-refresh@0.17.0: {}
 
-  react-router@7.18.5(react-dom@19.1.0(react@19.1.0))(react@19.1.0):
+  react-router@7.18.8(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0):
     dependencies:
       cookie: 1.0.2
       react: 19.1.0
       set-cookie-parser: 2.7.1
     optionalDependencies:
+      '@types/react': 19.1.8
       react-dom: 19.1.0(react@19.1.0)
 
   react@19.1.0: {}
